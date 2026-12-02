@@ -1,3 +1,4 @@
+import HeroBackgroundVideo from "@/components/hero-background-video";
 import {
   ArrowDown,
   ArrowRight,
@@ -51,17 +52,7 @@ export default function Home() {
 
       <section className="hero" id="inicio">
         <div className="hero-media" aria-hidden="true">
-          <video
-            className="hero-background-video"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            poster="/media/legal-team.jpg"
-          >
-            <source src="/media/hero-legal.mp4" type="video/mp4" />
-          </video>
+          <HeroBackgroundVideo />
           <div className="hero-video-overlay" />
         </div>
         <div className="container hero-content">

@@ -806,7 +806,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-background-video {
-    display: none;
+    display: block;
   }
 
   .hero-media {
