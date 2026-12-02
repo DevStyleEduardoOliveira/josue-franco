@@ -63,7 +63,7 @@ export default function HeroBackgroundVideo() {
       loop
       playsInline
       preload="auto"
-      poster="/media/legal-team.jpg"
+      poster="/media/josue-franco-autoridade.webp"
       disablePictureInPicture
       controlsList="nodownload noplaybackrate nofullscreen"
       tabIndex={-1}

@@ -1,4 +1,4 @@
-import HeroBackgroundVideo from "@/components/hero-background-video";
+
 import {
   ArrowDown,
   ArrowRight,
@@ -13,6 +13,7 @@ import {
   Users,
 } from "lucide-react";
 
+import HeroBackgroundVideo from "@/components/hero-background-video";
 import { siteConfig } from "@/lib/site-config";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 
@@ -55,6 +56,7 @@ export default function Home() {
           <HeroBackgroundVideo />
           <div className="hero-video-overlay" />
         </div>
+
         <div className="container hero-content">
           <div className="hero-copy">
             <div className="eyebrow eyebrow-light">
@@ -77,6 +79,7 @@ export default function Home() {
               <a href="#contato" className="button button-gold">
                 Converse com o escritório <ArrowUpRight size={18} />
               </a>
+
               <a href="#sobre" className="hero-secondary">
                 Conheça nossa atuação <ArrowDown size={16} />
               </a>
@@ -113,6 +116,7 @@ export default function Home() {
               <span className="eyebrow-line" />
               NOSSA ESSÊNCIA
             </div>
+
             <h2 className="section-heading">
               O Direito exige conhecimento.
               <em> As pessoas exigem compromisso.</em>
@@ -125,6 +129,7 @@ export default function Home() {
               atenção. Por isso, acreditamos em uma advocacia que une análise
               cuidadosa, comunicação transparente e estratégia.
             </p>
+
             <a href="#sobre" className="text-link">
               Conheça nossa abordagem <ArrowRight size={17} />
             </a>
@@ -135,26 +140,21 @@ export default function Home() {
       <section className="about-section section-pad" id="sobre">
         <div className="container about-grid">
           <div className="portrait-frame">
-            <div className="portrait-gallery">
+            <div className="portrait-gallery authority-portrait">
               <img
                 className="portrait-main-image"
-                src="/media/lawyer-consultation.jpg"
-                alt="Advogado em reunião de atendimento jurídico com clientes"
+                src="/media/josue-franco-autoridade.webp"
+                alt="Josué Franco em retrato profissional"
+                loading="lazy"
+                decoding="async"
               />
-              <img
-                className="portrait-secondary-image"
-                src="/media/legal-team.jpg"
-                alt="Profissionais em reunião em ambiente jurídico"
-              />
-              <div className="portrait-image-label">
-                <span>ATUAÇÃO JURÍDICA</span>
-                <small>IMAGENS ILUSTRATIVAS</small>
-              </div>
             </div>
+
             <div className="portrait-caption">
               <span>JOSUÉ FRANCO</span>
               <small>ADVOGADO</small>
             </div>
+
             <div className="portrait-corner" />
           </div>
 
@@ -163,25 +163,34 @@ export default function Home() {
               <span className="eyebrow-line" />
               APRESENTAÇÃO
             </div>
+
             <h2 className="section-heading">
               Uma atuação pautada pela
               <em> seriedade e confiança.</em>
             </h2>
+
             <p>
               A advocacia começa pela escuta. Compreender cada situação,
               avaliar caminhos possíveis e orientar decisões com clareza são
               princípios essenciais de um atendimento jurídico responsável.
             </p>
+
             <p>
-              Esta apresentação será complementada com a trajetória
-              profissional, formação acadêmica e experiência de Josué Franco,
-              após confirmação das informações oficiais.
+              Cada atendimento considera as particularidades da situação,
+              com análise cuidadosa, comunicação clara e orientação sobre
+              os caminhos juridicamente possíveis.
             </p>
 
             <div className="about-points">
-              <div><Check size={17} /> Atendimento individualizado</div>
-              <div><Check size={17} /> Análise técnica e estratégica</div>
-              <div><Check size={17} /> Comunicação transparente</div>
+              <div>
+                <Check size={17} /> Atendimento individualizado
+              </div>
+              <div>
+                <Check size={17} /> Análise técnica e estratégica
+              </div>
+              <div>
+                <Check size={17} /> Comunicação transparente
+              </div>
             </div>
 
             <div className="signature">
@@ -200,11 +209,13 @@ export default function Home() {
                 <span className="eyebrow-line" />
                 ÁREAS DE ATUAÇÃO
               </div>
+
               <h2 className="section-heading section-heading-light">
                 Conhecimento jurídico
                 <em> aplicado a cada desafio.</em>
               </h2>
             </div>
+
             <p>
               Soluções jurídicas devem considerar o contexto, os objetivos e
               as particularidades de cada caso.
@@ -221,15 +232,21 @@ export default function Home() {
                     <span>{area.number}</span>
                     <Icon size={27} strokeWidth={1.35} />
                   </div>
+
                   <h3>{area.title}</h3>
                   <p>{area.description}</p>
-                  <a href="#contato" aria-label={`Consultar sobre ${area.title}`}>
+
+                  <a
+                    href="#contato"
+                    aria-label={`Consultar sobre ${area.title}`}
+                  >
                     <ArrowUpRight size={19} />
                   </a>
                 </article>
               );
             })}
           </div>
+
           <p className="areas-disclaimer">
             Áreas ilustrativas e sujeitas à confirmação pelo profissional antes
             da publicação definitiva.
@@ -244,6 +261,7 @@ export default function Home() {
               <span className="eyebrow-line" />
               NOSSO COMPROMISSO
             </div>
+
             <h2 className="section-heading">
               Mais do que orientação.
               <em> Clareza para decidir.</em>
@@ -252,22 +270,37 @@ export default function Home() {
 
           <div className="approach-grid">
             <article>
-              <span className="approach-icon"><Award /></span>
+              <span className="approach-icon">
+                <Award />
+              </span>
               <span className="approach-number">01</span>
               <h3>Responsabilidade</h3>
-              <p>Seriedade e cuidado na condução de cada demanda jurídica.</p>
+              <p>
+                Seriedade e cuidado na condução de cada demanda jurídica.
+              </p>
             </article>
+
             <article>
-              <span className="approach-icon"><ShieldCheck /></span>
+              <span className="approach-icon">
+                <ShieldCheck />
+              </span>
               <span className="approach-number">02</span>
               <h3>Transparência</h3>
-              <p>Orientações claras para decisões conscientes e bem fundamentadas.</p>
+              <p>
+                Orientações claras para decisões conscientes e bem
+                fundamentadas.
+              </p>
             </article>
+
             <article>
-              <span className="approach-icon"><Clock3 /></span>
+              <span className="approach-icon">
+                <Clock3 />
+              </span>
               <span className="approach-number">03</span>
               <h3>Dedicação</h3>
-              <p>Atenção às particularidades e ao contexto de cada cliente.</p>
+              <p>
+                Atenção às particularidades e ao contexto de cada cliente.
+              </p>
             </article>
           </div>
         </div>
@@ -280,10 +313,12 @@ export default function Home() {
               <span className="eyebrow-line" />
               CONTATO
             </div>
+
             <h2 className="section-heading section-heading-light">
               Seu próximo passo começa com
               <em> uma boa conversa.</em>
             </h2>
+
             <p>
               Entre em contato para apresentar sua situação e verificar as
               possibilidades de atendimento.
@@ -293,10 +328,12 @@ export default function Home() {
           <div className="contact-panel">
             <span className="contact-panel-label">ATENDIMENTO JURÍDICO</span>
             <h3>Vamos conversar?</h3>
+
             <p>
               Utilize o canal de contato do escritório para solicitar
               informações sobre atendimento.
             </p>
+
             {siteConfig.whatsappNumber ? (
               <a
                 className="button button-gold button-full"
@@ -311,7 +348,10 @@ export default function Home() {
                 Configurar contato do escritório <ArrowUpRight size={18} />
               </a>
             )}
-            <small>Informações de contato serão atualizadas após confirmação.</small>
+
+            <small>
+              Informações de contato serão atualizadas após confirmação.
+            </small>
           </div>
         </div>
       </section>
@@ -334,6 +374,7 @@ export default function Home() {
             VOLTAR AO TOPO <ChevronDown size={15} />
           </a>
         </div>
+
         <div className="container footer-bottom">
           <span>© 2026 Josué Franco. Todos os direitos reservados.</span>
           <span>Conteúdo institucional sujeito à validação profissional.</span>
