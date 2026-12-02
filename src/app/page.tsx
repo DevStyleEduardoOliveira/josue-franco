@@ -8,6 +8,9 @@ import {
   Check,
   ChevronDown,
   Clock3,
+  ClipboardCheck,
+  FileSearch,
+  MessageCircle,
   Scale,
   ShieldCheck,
   Users,
@@ -24,16 +27,58 @@ const icons = {
   "shield-check": ShieldCheck,
 };
 
+const atendimentoPilares = [
+  {
+    number: "01",
+    icon: MessageCircle,
+    title: "Escuta e atenção",
+    description:
+      "Compreensão cuidadosa da situação apresentada, considerando o contexto e as necessidades de cada pessoa.",
+  },
+  {
+    number: "02",
+    icon: FileSearch,
+    title: "Análise individualizada",
+    description:
+      "Exame das particularidades de cada demanda para identificar questões relevantes e caminhos juridicamente possíveis.",
+  },
+  {
+    number: "03",
+    icon: Scale,
+    title: "Orientação jurídica",
+    description:
+      "Informações claras sobre direitos, procedimentos, possibilidades e aspectos jurídicos envolvidos.",
+  },
+  {
+    number: "04",
+    icon: ShieldCheck,
+    title: "Ética e responsabilidade",
+    description:
+      "Atuação orientada pelo respeito às normas profissionais, ao sigilo e à responsabilidade no exercício da advocacia.",
+  },
+  {
+    number: "05",
+    icon: ClipboardCheck,
+    title: "Acompanhamento",
+    description:
+      "Atenção às etapas do atendimento e comunicação objetiva sobre o andamento das questões jurídicas.",
+  },
+];
+
 export default function Home() {
   return (
     <main>
       <header className="site-header">
         <div className="container header-inner">
-          <a href="#inicio" className="brand" aria-label="Josué Franco - Início">
-            <span className="brand-symbol">JF</span>
+          <a
+            href="#inicio"
+            className="brand"
+            aria-label="Dr. Josué Lopes - Início"
+          >
+            <span className="brand-symbol">JL</span>
             <span className="brand-text">
-              <strong>JOSUÉ FRANCO</strong>
-              <small>ADVOCACIA</small>
+              <strong>DR. JOSUÉ LOPES</strong>
+              <small>ADVOCACIA · OAB/RS 119835</small>
             </span>
           </a>
 
@@ -61,7 +106,7 @@ export default function Home() {
           <div className="hero-copy">
             <div className="eyebrow eyebrow-light">
               <span className="eyebrow-line" />
-              ADVOCACIA ESTRATÉGICA
+              ADVOCACIA E CONSULTORIA JURÍDICA
             </div>
 
             <h1>
@@ -144,15 +189,15 @@ export default function Home() {
               <img
                 className="portrait-main-image"
                 src="/media/josue-franco-autoridade.webp"
-                alt="Josué Franco em retrato profissional"
+                alt="Dr. Josué Lopes em retrato profissional"
                 loading="lazy"
                 decoding="async"
               />
             </div>
 
             <div className="portrait-caption">
-              <span>JOSUÉ FRANCO</span>
-              <small>ADVOGADO</small>
+              <span>DR. JOSUÉ LOPES</span>
+              <small>ADVOGADO · OAB/RS 119835</small>
             </div>
 
             <div className="portrait-corner" />
@@ -161,7 +206,7 @@ export default function Home() {
           <div className="about-copy">
             <div className="eyebrow">
               <span className="eyebrow-line" />
-              APRESENTAÇÃO
+              APRESENTAÇÃO PROFISSIONAL
             </div>
 
             <h2 className="section-heading">
@@ -194,8 +239,8 @@ export default function Home() {
             </div>
 
             <div className="signature">
-              <span>Josué Franco</span>
-              <small>ADVOCACIA</small>
+              <span>Dr. Josué Lopes</span>
+              <small>ADVOGADO · OAB/RS 119835</small>
             </div>
           </div>
         </div>
@@ -248,8 +293,8 @@ export default function Home() {
           </div>
 
           <p className="areas-disclaimer">
-            Áreas ilustrativas e sujeitas à confirmação pelo profissional antes
-            da publicação definitiva.
+            As informações sobre áreas de atuação devem corresponder aos
+            serviços efetivamente prestados pelo profissional.
           </p>
         </div>
       </section>
@@ -299,9 +344,53 @@ export default function Home() {
               <span className="approach-number">03</span>
               <h3>Dedicação</h3>
               <p>
-                Atenção às particularidades e ao contexto de cada cliente.
+                Atenção às particularidades e ao contexto de cada atendimento.
               </p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="service-standards-section section-pad" id="compromissos">
+        <div className="container">
+          <div className="section-topline standards-topline">
+            <div>
+              <div className="eyebrow">
+                <span className="eyebrow-line" />
+                EXPERIÊNCIA DE ATENDIMENTO
+              </div>
+
+              <h2 className="section-heading">
+                Um atendimento orientado por
+                <em> princípios essenciais.</em>
+              </h2>
+            </div>
+
+            <p>
+              Conheça os princípios que orientam a relação profissional e a
+              condução de cada atendimento jurídico.
+            </p>
+          </div>
+
+          <div className="standards-grid">
+            {atendimentoPilares.map((item) => {
+              const Icon = item.icon;
+
+              return (
+                <article className="standard-card" key={item.number}>
+                  <div className="standard-card-top">
+                    <span className="standard-icon">
+                      <Icon size={25} strokeWidth={1.5} />
+                    </span>
+                    <span className="standard-number">{item.number}</span>
+                  </div>
+
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
+                  <span className="standard-card-line" />
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -326,7 +415,9 @@ export default function Home() {
           </div>
 
           <div className="contact-panel">
-            <span className="contact-panel-label">ATENDIMENTO JURÍDICO</span>
+            <span className="contact-panel-label">
+              ADVOCACIA E CONSULTORIA JURÍDICA
+            </span>
             <h3>Vamos conversar?</h3>
 
             <p>
@@ -350,7 +441,8 @@ export default function Home() {
             )}
 
             <small>
-              Informações de contato serão atualizadas após confirmação.
+              O atendimento será realizado conforme a disponibilidade e os
+              canais oficiais do escritório.
             </small>
           </div>
         </div>
@@ -359,15 +451,15 @@ export default function Home() {
       <footer className="site-footer">
         <div className="container footer-main">
           <a href="#inicio" className="brand footer-brand">
-            <span className="brand-symbol">JF</span>
+            <span className="brand-symbol">JL</span>
             <span className="brand-text">
-              <strong>JOSUÉ FRANCO</strong>
-              <small>ADVOCACIA</small>
+              <strong>DR. JOSUÉ LOPES</strong>
+              <small>OAB/RS 119835</small>
             </span>
           </a>
 
           <p>
-            Advocacia pautada pela ética, responsabilidade e compromisso.
+            Advocacia e Consultoria Jurídica Dr. Josué Lopes.
           </p>
 
           <a href="#inicio" className="back-top">
@@ -375,9 +467,14 @@ export default function Home() {
           </a>
         </div>
 
+        <div className="container footer-legal">
+          <strong>ADVOCACIA E CONSULTORIA JURÍDICA DR. JOSUÉ LOPES</strong>
+          <span>Advogado inscrito na OAB/RS sob o nº 119835</span>
+        </div>
+
         <div className="container footer-bottom">
-          <span>© 2026 Josué Franco. Todos os direitos reservados.</span>
-          <span>Conteúdo institucional sujeito à validação profissional.</span>
+          <span>© 2026 Dr. Josué Lopes. Todos os direitos reservados.</span>
+          <span>Conteúdo informativo de caráter institucional.</span>
         </div>
       </footer>
 
